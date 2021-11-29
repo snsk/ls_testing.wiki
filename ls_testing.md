@@ -4,5 +4,5 @@
 2020-11 時点の ubuntsu-latest Ubuntu 20.04.3 LTS の ls コマンド
 
 ## Test base
-* $man ls
+* [$man ls](https://github.com/snsk/ls_testing/wiki/man-ls(1))
 * Detail page https://www.gnu.org/software/coreutils/manual/html_node/ls-invocation.html#ls-invocation
