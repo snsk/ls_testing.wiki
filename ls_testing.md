@@ -9,3 +9,5 @@
 
 ## Source code(Coreutils)
 * https://github.com/coreutils/coreutils/blob/master/src/ls.c
+* argument switch
+** https://github.com/coreutils/coreutils/blob/5e36c0ce078a65c7dac6ac5ebdfb0cf096856427/src/ls.c#L1916
