@@ -16,7 +16,7 @@
 ### 重要な動作仕様
 * "Later options override earlier options that are incompatible."
 * "by default ls lists the contents of directories, not recursively, and omitting files with names beginning with ‘.’"
+* "By default, the output is sorted alphabetically, according to the locale settings in effect."
 
 ## playground
 * https://www.katacoda.com/courses/ubuntu/playground2004
-* "By default, the output is sorted alphabetically, according to the locale settings in effect."
