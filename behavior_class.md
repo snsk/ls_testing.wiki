@@ -1,4 +1,9 @@
 ## Which files are listed
+
+### Arguments Value
+-a, -A, -B, -d, -H, dereference-command-line-symlink-to-dir, group-directories-first, hide=PATTERN, -I pattern, -L, -R
+
+### Detail
 * -a, --all: In directories, do not ignore file names that start with '.'.
 * -A, --almost-all: In directories, do not ignore all file names that start with ‘.’; ignore only . and ... The --all (-a) option overrides this option.
 * -B, --ignore-backups: In directories, ignore files that end with Tilda. This option is equivalent to "--ignore=*~" "--ignore='.*~'".
