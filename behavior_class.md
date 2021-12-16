@@ -25,4 +25,4 @@ The first option ignores names of length 3 or more that start with ‘.’, the 
 ## What information is listed
 
 ### Arguments Value
---author, -D, --dired, --full-time
+--author, (-D, --dired), --full-time, -g, (-G, --no-group), (-h, --human-readable), (-i, --inode), (-l, --format=long, --format=verbose), (-n, --numeric-uid-gid), -o, (-s, --size), --si, (-Z, --context)
