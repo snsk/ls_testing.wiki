@@ -21,3 +21,8 @@ The first option ignores names of length 3 or more that start with ‘.’, the 
 * -L, --dereference: When showing file information for a symbolic link, show information for the file the link references rather than the link itself. However, even with this option, ls still prints the name of the link itself, not the name of the file that the link points to.
 
 * -R, --recursive: List the contents of all directories recursively.
+
+## What information is listed
+
+### Arguments Value
+--author, -D, --dired, --full-time
