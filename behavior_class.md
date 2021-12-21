@@ -11,3 +11,19 @@
 --author, (-D, --dired), --full-time, -g, (-G, --no-group), (-h, --human-readable), (-i, --inode), (-l, --format=long, --format=verbose), (-n, --numeric-uid-gid), -o, (-s, --size), --si, (-Z, --context)
 
 > These options affect the information that ls displays. By default, only file names are shown.
+
+## Sorting the output
+
+TBD.
+
+## General output formatting	  	
+
+TBD. 
+
+## Formatting file timestamps
+
+TBD. 
+
+## Formatting the file names
+
+TBD. 
