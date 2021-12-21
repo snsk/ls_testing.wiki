@@ -1,7 +1,7 @@
 ## Which files are listed
 
 ### Arguments Value
--a, -A, -B, -d, -H, dereference-command-line-symlink-to-dir, group-directories-first, hide=PATTERN, -I pattern, -L, -R
+(-a, -all), (-A, --almost-all), (-B, --ignore-backups), (-d, --directory), (-H, --dereference-command-line), dereference-command-line-symlink-to-dir, group-directories-first, hide=PATTERN, -I pattern, (-L, --dereference), (-R, --recursive)
 
 ### Detail
 * -a, --all: In directories, do not ignore file names that start with '.'.
