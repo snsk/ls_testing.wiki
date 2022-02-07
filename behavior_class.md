@@ -14,7 +14,8 @@
 
 ## Sorting the output
 
-TBD.
+### Arguments Value
+(-c, --time = ctime', --time = status),  -f, (-r, --reverse),  (-S, --sort=size), (-t, --sort=time), (-u, --time=atime, --time=access, --time=use), (--time=birth, --time=creation), (-U, --sort=none), (-v, --sort=width), (-X, --sort=extension)
 
 ## General output formatting	  	
 
