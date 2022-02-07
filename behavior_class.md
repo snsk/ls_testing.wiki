@@ -17,6 +17,8 @@
 ### Arguments Value
 (-c, --time = ctime', --time = status),  -f, (-r, --reverse),  (-S, --sort=size), (-t, --sort=time), (-u, --time=atime, --time=access, --time=use), (--time=birth, --time=creation), (-U, --sort=none), (-v, --sort=width), (-X, --sort=extension)
 
+> These options change the order in which ls sorts the information it outputs. By default, sorting is done by character code (e.g., ASCII order).
+
 ## General output formatting	  	
 
 TBD. 
