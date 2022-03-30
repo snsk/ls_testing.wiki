@@ -13,7 +13,7 @@ Verify the basic behavior as a command, as described in the following document.
 
 https://www.gnu.org/software/coreutils/manual/html_node/ls-invocation.html#ls-invocation
 
-For examole:
+For example:
 * Later options override earlier options that are incompatible.
 * by default ls lists the contents of directories, not recursively, and omitting files with names beginning with ‘.’
 * By default, the output is sorted alphabetically, according to the locale settings in effect."
