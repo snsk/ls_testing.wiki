@@ -13,5 +13,6 @@ Verify the basic behavior as a command, as described in the following document.
 
 https://www.gnu.org/software/coreutils/manual/html_node/ls-invocation.html#ls-invocation
 
-The test design by CFD according to the above document is as follows
+The test design by CFD according to the above document is as follows:
+
 ![Cause-flow-diagram_FunctionalSpec ConfirmanceBasic Behavior](https://user-images.githubusercontent.com/462430/166615637-afa6c737-f996-4931-8e4b-93b149a32de2.png)
