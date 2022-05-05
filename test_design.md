@@ -5,7 +5,7 @@
 * Security/Performance/Usability are not currently considered.
 * ls command has no state, so no need to consider it
 
-## Test Case Design（abstract）
+## Test Case Design
 
 ### Functional_SpecConfirmance_BasicBehavior
 
