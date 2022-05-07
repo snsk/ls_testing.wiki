@@ -27,5 +27,11 @@ Verify the single arguments as a command, described in the following document. I
 
 https://www.gnu.org/software/coreutils/manual/html_node/Which-files-are-listed.html
 
+The test design by CFD according to the above document is as follows(Using GIHOZ):
+*vi(value independent): Specify appropriate values according to test conditions at the time of test implementation, independent of test design.
 
+![Cause-flow-diagram_Functional_SpecConfirmance_Arguments_Single_WhichFilesAreListed](https://user-images.githubusercontent.com/462430/167243345-f53e4191-2fe1-43d1-8e45-ef756f33bd91.png)
 
+#### Test Cases
+
+https://gihoz.com/users/snsk/repositories/ls_testing/documents/cause_flow_diagram/ffb93c29-1194-4d49-bf7c-aa66abc107d4
