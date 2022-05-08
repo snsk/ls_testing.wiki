@@ -5,6 +5,10 @@
 * Security/Performance/Usability are not currently considered.
 * ls command has no state, so no need to consider it
 
+### What is Abstract Test Cases?
+
+Abstract Test Cases has not concrete value of test cases with test procedure. These are define while test imprementation. To express it more clearly, supplement with "value independet".
+
 ## Test Case Design
 
 ### Functional_SpecConfirmance_BasicBehavior
@@ -17,7 +21,7 @@ The test design by CFD according to the above document is as follows(Using GIHOZ
 
 ![Cause-flow-diagram_FunctionalSpec ConfirmanceBasic Behavior](https://user-images.githubusercontent.com/462430/166615637-afa6c737-f996-4931-8e4b-93b149a32de2.png)
 
-#### Test Cases
+#### Abstract Test Cases
 
 https://gihoz.com/users/snsk/repositories/ls_testing/documents/cause_flow_diagram/991c7722-3cee-4519-aba7-86b0de69bc93
 
@@ -32,6 +36,6 @@ The test design by CFD according to the above document is as follows(Using GIHOZ
 
 ![Cause-flow-diagram_Functional_SpecConfirmance_Arguments_Single_WhichFilesAreListed](https://user-images.githubusercontent.com/462430/167243345-f53e4191-2fe1-43d1-8e45-ef756f33bd91.png)
 
-#### Test Cases
+#### Abstract Test Cases
 
 https://gihoz.com/users/snsk/repositories/ls_testing/documents/cause_flow_diagram/ffb93c29-1194-4d49-bf7c-aa66abc107d4
