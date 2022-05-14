@@ -21,7 +21,7 @@ The test design by CFD according to the above document is as follows(Using GIHOZ
 
 ![Cause-flow-diagram_FunctionalSpec ConfirmanceBasic Behavior](https://user-images.githubusercontent.com/462430/166615637-afa6c737-f996-4931-8e4b-93b149a32de2.png)
 
-#### Abstract Test Cases
+#### High Level Test Cases
 
 https://gihoz.com/users/snsk/repositories/ls_testing/documents/cause_flow_diagram/991c7722-3cee-4519-aba7-86b0de69bc93
 
@@ -36,6 +36,6 @@ The test design by CFD according to the above document is as follows(Using GIHOZ
 
 ![Cause-flow-diagram_Functional_SpecConfirmance_Arguments_Single_WhichFilesAreListed](https://user-images.githubusercontent.com/462430/167243345-f53e4191-2fe1-43d1-8e45-ef756f33bd91.png)
 
-#### Abstract Test Cases
+#### High Level Test Cases
 
 https://gihoz.com/users/snsk/repositories/ls_testing/documents/cause_flow_diagram/ffb93c29-1194-4d49-bf7c-aa66abc107d4
