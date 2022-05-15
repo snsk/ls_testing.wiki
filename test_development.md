@@ -9,7 +9,7 @@
 
 Abstract Test Cases has not concrete value of test cases with test procedure. These are define while test imprementation. To express it more clearly, supplement with "value independet".
 
-## Test Case Design
+## Test Design
 
 ### Functional_SpecConfirmance_BasicBehavior
 
