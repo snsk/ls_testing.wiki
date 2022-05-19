@@ -5,10 +5,6 @@
 * Security/Performance/Usability are not currently considered.
 * ls command has no state, so no need to consider it
 
-### What is Abstract Test Cases?
-
-Abstract Test Cases has not concrete value of test cases with test procedure. These are define while test imprementation. To express it more clearly, supplement with "value independet".
-
 ## Test Design
 
 ### Functional_SpecConfirmance_BasicBehavior
