@@ -21,6 +21,10 @@ The test design by CFD according to the above document is as follows(Using GIHOZ
 
 https://gihoz.com/users/snsk/repositories/ls_testing/documents/cause_flow_diagram/991c7722-3cee-4519-aba7-86b0de69bc93
 
+#### Low Level Test Cases (Implementation）
+
+https://github.com/snsk/ls_testing/blob/main/features/steps/Functional_SpecConfirmance_BasicBehavior.py
+
 ### Functional_SpecConfirmance_Arguments_Single_WhichFilesAreListed
 
 Verify the single arguments as a command, described in the following document. In this section, we will test the "which files to list" argument alone.
