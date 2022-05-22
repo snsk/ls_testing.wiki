@@ -23,6 +23,7 @@ https://gihoz.com/users/snsk/repositories/ls_testing/documents/cause_flow_diagra
 
 #### Low Level Test Cases (Implementation）
 
+https://github.com/snsk/ls_testing/blob/main/features/Functional_SpecConfirmance_BasicBehavior.feature
 https://github.com/snsk/ls_testing/blob/main/features/steps/Functional_SpecConfirmance_BasicBehavior.py
 
 ### Functional_SpecConfirmance_Arguments_Single_WhichFilesAreListed
