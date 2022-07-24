@@ -40,3 +40,8 @@ The test design by CFD according to the above document is as follows(Using GIHOZ
 #### High Level Test Cases
 
 https://gihoz.com/users/snsk/repositories/ls_testing/documents/cause_flow_diagram/ffb93c29-1194-4d49-bf7c-aa66abc107d4
+
+#### Low Level Test Cases (Implementation）
+
+https://github.com/snsk/ls_testing/blob/main/features/Functional_SpecConfirmance_Arguments_Single_WhichFilesAreListed.feature
+https://github.com/snsk/ls_testing/blob/main/features/steps/Functional_SpecConfirmance_Arguments_Single_WhichFilesAreListed.py
