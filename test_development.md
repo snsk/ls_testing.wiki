@@ -4,6 +4,7 @@
 
 * Security/Performance/Usability are not currently considered.
 * ls command has no state, so no need to consider it
+* Test design refers to the gnu specification.
 
 ## Test Design
 
