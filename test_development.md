@@ -8,7 +8,7 @@
 
 ## Test Design
 
-Although there are aspects of the ls command specification that should be tested, such as "What information is listed" and "Sorting the output," for the sake of proof of test design concepts, we will only cover the basic behavior and the typical options of the ls command, such as "Which files are listed".
+Although there are aspects of the ls command specification that should be tested, such as "What information is listed" and "Sorting the output," for the proof of test design concepts, we will only cover the basic behavior and the typical options of the ls command, such as "Which files are listed".
 
 ### Functional_SpecConfirmance_BasicBehavior
 
