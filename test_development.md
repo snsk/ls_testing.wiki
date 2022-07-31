@@ -61,4 +61,23 @@ There is no expected behavior in the Gnu manual for the combination of options. 
 
 #### Testware
 
+### Robustness_File_Hierarchy_Fuzzing
+
 https://github.com/snsk/ls_testing/blob/main/combi_testware.py
+
+Various directory and file structures will be generated and given to the ls command to verify that no serious malfunctions such as crashes or freezes occur. The following elements of directory and file structures are assumed.
+
+* Number of directories
+* Length of directory name
+* directory hierarchy
+* Number of files
+* Length of file names
+* number of symbolic links
+* length of symbolic link names
+
+General restrictions for Linux and file systems are as follows
+
+* Maximum length of file names (directory names) is 255 bytes
+* Maximum length of path names is 1023 bytes
+
+Although not a specific system constraint, it has been reported that the shell crashes if the number of files is too large, and this is not a crash of the ls command, so the maximum number of files to be generated should be limited to about 10,000.
