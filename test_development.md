@@ -48,3 +48,17 @@ https://gihoz.com/users/snsk/repositories/ls_testing/documents/cause_flow_diagra
 
 https://github.com/snsk/ls_testing/blob/main/features/Functional_SpecConfirmance_Arguments_Single_WhichFilesAreListed.feature
 https://github.com/snsk/ls_testing/blob/main/features/steps/Functional_SpecConfirmance_Arguments_Single_WhichFilesAreListed.py
+
+### Functional_SpecConfirmance_Arguments_Combination_WhichFilesAreListed
+
+Two combinations of options were generated with the following code.
+
+```python
+arg_combi_list = list(itertools.combinations(args ,2))
+```
+
+There is no expected behavior in the Gnu manual for the combination of options. Therefore, Tested the behavior on Ubuntu 20.04 LTS with pytest by setting the expected behavior with an immediate value as a test oracle.
+
+#### Testware
+
+https://github.com/snsk/ls_testing/blob/main/combi_testware.py
