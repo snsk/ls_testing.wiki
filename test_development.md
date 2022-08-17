@@ -1,6 +1,6 @@
 ## Architecture
 
-<img src="https://user-images.githubusercontent.com/462430/185053759-10d33ad0-2ccb-431c-ba02-810c1e39db9a.png" width="50%">
+<img src="https://user-images.githubusercontent.com/462430/185053759-10d33ad0-2ccb-431c-ba02-810c1e39db9a.png" width="65%">
 
 * Security/Performance/Usability are not currently considered.
 * ls command has no state, so no need to consider it
