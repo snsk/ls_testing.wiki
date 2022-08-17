@@ -18,7 +18,7 @@ https://www.gnu.org/software/coreutils/manual/html_node/ls-invocation.html#ls-in
 
 The test design by CFD according to the above document is as follows(Using GIHOZ):
 
-![Cause-flow-diagram_FunctionalSpec ConfirmanceBasic Behavior](https://user-images.githubusercontent.com/462430/166615637-afa6c737-f996-4931-8e4b-93b149a32de2.png)
+<img src="https://user-images.githubusercontent.com/462430/185015310-be761d65-b129-4ae1-8db6-46f4edc7ba43.png" width="80%">
 
 #### High Level Test Cases
 
