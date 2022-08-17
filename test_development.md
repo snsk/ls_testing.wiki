@@ -1,6 +1,6 @@
 ## Architecture
 
-<img src="https://user-images.githubusercontent.com/462430/154645917-e3402934-8121-4b55-ab90-4eb11ddece05.png" width="70%">
+<img src="https://user-images.githubusercontent.com/462430/185053759-10d33ad0-2ccb-431c-ba02-810c1e39db9a.png" width="50%">
 
 * Security/Performance/Usability are not currently considered.
 * ls command has no state, so no need to consider it
@@ -79,3 +79,9 @@ General restrictions for Linux and file systems are as follows
 * Maximum length of path names is 1023 bytes
 
 Although not a specific system constraint, it has been reported that the shell crashes if the number of files is too large, and this is not a crash of the ls command, so the maximum number of files to be generated should be limited to about 1000.
+
+### Robustness_Consider_Noise
+
+This test deals with noise that is not covered by the conformance test based on the specification. A ralph chart is used to organize the structure of the test.
+
+<img src="https://user-images.githubusercontent.com/462430/185053926-08dd68bc-2f8a-4bcb-a316-36fa518f9176.png" width="50%">
