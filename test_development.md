@@ -3,7 +3,7 @@
 <img src="https://user-images.githubusercontent.com/462430/185053759-10d33ad0-2ccb-431c-ba02-810c1e39db9a.png" width="65%">
 
 * Security/Performance/Usability are not currently considered.
-* ls command has no state, so no need to consider it
+* ls command has no state(regarding input data), so no need to consider it.
 * Test design refers to the gnu specification.
 
 ## Test Design
@@ -85,3 +85,6 @@ Although not a specific system constraint, it has been reported that the shell c
 This test deals with noise that is not covered by the conformance test based on the specification. A ralph chart is used to organize the structure of the test.
 
 <img src="https://user-images.githubusercontent.com/462430/185053926-08dd68bc-2f8a-4bcb-a316-36fa518f9176.png" width="50%">
+
+* The input to the ls command is the directory/file structure, and the output is the data that will be formatted and printed to standard output. These are covered in the conformance testing and hierarchy fuzzing.
+* In its pure behavior, the ls command does not maintain state affected by input data, execution history, etc.
