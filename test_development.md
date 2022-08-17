@@ -88,3 +88,5 @@ This test deals with noise that is not covered by the conformance test based on 
 
 * The input to the ls command is the directory/file structure, and the output is the data that will be formatted and printed to standard output. These are covered in the conformance testing and hierarchy fuzzing.
 * In its pure behavior, the ls command does not maintain state affected by input data, execution history, etc.
+* Therefore, noise is the main consideration here. The expected noise for the ls command is as follows.
+    * Has no permission.
