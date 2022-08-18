@@ -92,7 +92,10 @@ This test deals with noise that is not covered by the conformance test based on 
 
 #### Noise
 * Has no permission.
+* Not exist file/directory name.
 
 #### Active Noise
-*
+* Long long file/directory name(fuzzing covered).
+* Long long file path(fuzzing covered).
+ 
 
