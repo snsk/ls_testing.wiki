@@ -91,11 +91,10 @@ This test deals with noise that is not covered by the conformance test based on 
 * Therefore, noise is the main consideration here. The expected noise for the ls command is as follows.
 
 #### Noise
-* Has no permission.
-* Not exist file/directory name.
+* ID1:Has no permission.
+* ID2:Not exist file/directory name.
 
 #### Active Noise
 * Long long file/directory name(fuzzing covered).
 * Long long file path(fuzzing covered).
- 
 
