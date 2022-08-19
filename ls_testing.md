@@ -1,7 +1,7 @@
 # Testing the "ls" command
 
 ## SUT
-2020-11 時点の ubuntsu-latest Ubuntu 20.04.3 LTS の ls コマンド
+ls command for ubuntsu-latest Ubuntu 20.04.3 LTS as of 2020-11
 
 ## Test base
 * [$man ls](https://github.com/snsk/ls_testing/wiki/man-ls(1))
