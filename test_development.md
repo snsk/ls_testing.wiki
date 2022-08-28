@@ -80,6 +80,12 @@ General restrictions for Linux and file systems are as follows
 
 Although not a specific system constraint, it has been reported that the shell crashes if the number of files is too large, and this is not a crash of the ls command, so the maximum number of files to be generated should be limited to about 1000.
 
+### Robustness_Arguments_Fuzzing
+
+Execute a random combination of options for the ls command. The directory structure to be executed is a 1/10th of the structure of Hierarchy Fuzzing. The options to be combined are those supported by Ubuntsu at the time of the test run and selected within the scope of this test as follows.
+
+* __arg_array = ["-a", "-A", "-B", "-d", "-H", "--dereference-command-line-symlink-to-dir", "--sort=size", "--sort=extension","--sort=none", "--hide=*.a","--ignore=*.a", "-L","-R", "."]
+
 ### Robustness_Consider_Noise
 
 This test deals with noise that is not covered by the conformance test based on the specification. A ralph chart is used to organize the structure of the test.
